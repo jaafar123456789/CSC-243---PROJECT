@@ -1,0 +1,32 @@
+[
+    {
+        "appointment_id": "101",
+        "appointment_date": "Monday",
+        "client_name": "Karim",
+        "slot_number": 1
+    },
+    {
+        "appointment_id": "102",
+        "appointment_date": "Monday",
+        "client_name": "Sara",
+        "slot_number": 4
+    },
+    {
+        "appointment_id": "103",
+        "appointment_date": "Wednesday",
+        "client_name": "Rami",
+        "slot_number": 2
+    },
+    {
+        "appointment_id": "123",
+        "appointment_date": "Friday",
+        "client_name": "qwe",
+        "slot_number": 1
+    },
+    {
+        "appointment_id": "104",
+        "appointment_date": "Friday",
+        "client_name": "Lina",
+        "slot_number": 6
+    }
+]
